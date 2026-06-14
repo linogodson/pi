@@ -1,0 +1,101 @@
+*{
+    background-color: rgb(255, 247, 198);
+    cursor: crosshair;
+}
+
+#subBtn{
+    background-color: rgb(206, 88, 88);
+    font-size: 25px;
+}
+
+#subBtn :hover{
+    background-color: rgb(101, 14, 14);
+}
+
+.meow{
+    font-size: 30px; 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#Header{
+    font-size: 30px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#Head3{
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#countLabel{
+    display: block;
+    text-align: left;
+    font-size: 10em;
+    font-family: Helvetica;
+    padding-left: 160px;
+}
+.H1{
+    font-size: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#btnContainer{
+    text-align: left;
+    padding-top: 200px;
+}
+#decreaseBtn{
+    background-color: rgb(206, 88, 88);
+}
+#increaseBtn{
+    background-color: rgb(206, 88, 88);
+}
+#resetBtn{
+    background-color: rgb(88, 143, 206);
+}
+#restBtn:hover{
+    background-color: rgb(14, 95, 101);
+}
+.buttons{
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: white;
+    border-radius: 5px;
+    transition: background-color 0.25s;  
+}
+.buttons :hover{
+    background-color: rgb(156, 47, 47);
+}
+
+#myButton{
+    font-size: 3em;
+    padding: 5px 20px;
+    border-radius: 5px;
+    background-color: rgb(206, 88, 88);
+
+}
+
+.myLabels{
+    font-size: 3em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.mew{
+    padding-top: 200px
+}
+
+#myButton:hover{
+    background-color: rgb(156, 47, 47);
+}
+#mybutton:active{
+    background-color: rgb(84, 9, 9);
+}
+.th{
+    font-size: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.H3{
+    font-size: 115px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    color: rgb(85, 47, 20);
+}
